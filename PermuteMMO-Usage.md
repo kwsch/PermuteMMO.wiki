@@ -4,7 +4,7 @@ Yes, CFW is needed to export data from RAM or savedata.
 # Inputs  
 - Your `main` savedata can be exported using any save manager. This is used to obtain accurate shiny rolls from Pokédex completion and Shiny Charm. Update this save file if you complete more Pokédex entries.
 - Your MMO block can be exported from RAM or the savedata. Name this `mmo.bin`. Dumping from RAM is not covered here.
-- Place both of these in the root directory.  
+- Place both of these in the directory like so.  
 
     ![image](https://user-images.githubusercontent.com/30205550/158839586-10cc1145-a09a-42e6-84d7-424281983526.png)
 
