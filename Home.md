@@ -36,7 +36,7 @@ Shiny: A1|A3|G1|G2|SB|A2 >>> Bonus Spawn2 = α-Voltorb-1: 2 (^3)
         - Please note that timid species such as Starly cannot be multi-battled; many others can be multi-battled if stunned with items prior to sending out your Pokémon.
     - `G` is for ghost spawns. `G2` in this case means to remove 2 spawns in any way (when the first wave is down to the last 4 spawns, multi-battling no longer matters), leave, and return.
         - This refers to the mechanic where if the first wave of the outbreak has fewer than 4 Pokémon remaining, leaving the area and returning advances the seed for ghost spawns that are not populated in game.
-        - If you are flying, you can set a flag marker and travel at least 120 meters away. You can also fast travel to a nearby camp that is farther than that just to be sure.
+        - You can set a flag marker and travel at least 120 meters away. You can also fast travel to a nearby camp that is farther than that just to be sure.
     - `SB` is for start bonus. Clear everything remaining in the first wave in any way desired to start the bonus wave.
     - `Bonus Spawn3` in this case means that when the bonus wave spawns the first 4 Pokémon, the 3rd one is expected to be shiny.
     - `α-Voltorb-1: 2 (^3)` denotes that this shiny required 2 shiny rolls and the final Pokémon will have a xor value of 3.
