@@ -44,7 +44,7 @@ SpawnInfo { BaseCount = 10, BonusCount = 6, BaseTable = 2500828034428872563, Bon
 ```  
 
 - The coordinates `(341.2, 55.7, 371.04)` are in `(x, z, y)` format. Each map is 1280 x 1280, and `(0, 0, 0)` is the top left of the map.
-- Parameters show the size of the outbreak as well as which encounter tables it draws from.
+- SpawnInfo shows the size of the outbreak as well as which encounter tables it draws from.
 - Following the paths requires at least a basic understanding of how MMO permutation RNG works.
     - `A` is for advances. `A1` means to clear 1 Pokémon. `A2` means to clear 2 Pokémon at once.
         - For multiple advances, it is suggested to engage Pokémon in battle and either defeat or capture multiple before leaving the battle.
