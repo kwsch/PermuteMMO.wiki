@@ -15,20 +15,35 @@ Yes, CFW is needed to export data from RAM or savedata.
 # Output  
 Example output from PermuteMMO:
 ```
-Spawner 6 at (594.0, 145.2, 447.95) shows Stunky
-Parameters: SpawnInfo { BaseCount = 9, BonusCount = 6, BaseTable = 5879838338794835955, BonusTable = 8541352368639812887 }
-Shiny: A1|A1|A1|A1|A1|G2|SB|A2 >>> Bonus Spawn2 = Skuntank: 15 (^6) -- NOT ALPHA
-Shiny: A2|A1|A1|A1|G1|G2|SB >>> Bonus Spawn3 = Skuntank: 11 (^14) -- NOT ALPHA
-Shiny: A2|A1|A1|A1|G2|G1|SB|A1|A1 >>> Bonus Spawn1 = Skuntank: 10 (^2) -- NOT ALPHA
+==========
+Permuting all possible paths for Crimson Mirelands.
+==========
+Spawner 1 at (341.2, 55.7, 371.04) shows Onix
+SpawnInfo { BaseCount = 9, BonusCount = 6, BaseTable = 7728816322758267991, BonusTable = 5067301193401662848 }
+* A1|A1|A1|A1|A1|G2|SB|A2        >>> Bonus Spawn2 = α-Onix:  2 *(^15)
+* A1|A2|A1|A1|G1|G1|SB|A1        >>> Bonus Spawn1 = α-Onix:  1 *(^12)
+* A1|A2|A1|A1|G1|G1|SB|A2        >>> Bonus Spawn1 = α-Onix:  1 *(^12)
+* A2|A2|A1|G1|G1|SB|A1           >>> Bonus Spawn1 = α-Onix: 12 *(^15)
+* A2|A2|A1|G1|G1|SB|A2           >>> Bonus Spawn1 = α-Onix: 12 *(^15)
+* A3|A2|G1|G1|SB                 >>> Bonus Spawn4 = α-Onix: 13 *(^ 6)
+* A3|A2|G1|G1|SB|A2              >>> Bonus Spawn2 = α-Onix: 13 *(^ 3)
+* A4|A1|G2|SB                    >>> Bonus Spawn2 = α-Onix:  6 *(^11)
 
-Spawner 7 at (451.9, 107.5, 628.09) shows Voltorb
-Parameters: SpawnInfo { BaseCount = 8, BonusCount = 6, BaseTable = 8428926536251210133, BonusTable = 11059864247233322566 }
-Shiny: A1|A1|A2|G2|G1|SB|A1|A1 >>> Bonus Spawn1 = α-Voltorb-1: 7 (^5)
-Shiny: A1|A2|A1|G1|SB|A2 >>> Bonus Spawn2 = α-Voltorb-1: 13 (^15)
-Shiny: A1|A3|G1|G2|SB|A2 >>> Bonus Spawn2 = α-Voltorb-1: 2 (^3)
+Spawner 4 at (580.0, 38.3, 902.2) shows Gastly
+SpawnInfo { BaseCount = 10, BonusCount = 6, BaseTable = 2500828034428872563, BonusTable = 5162342064273849495 }
+* A1|A1|A1|A3|G1|G1|G1|SB        >>> Bonus Spawn2 = Haunter:  5 *(^14) -- NOT ALPHA
+* A1|A1|A2|A1|A1|G2|G1|SB        >>> Bonus Spawn4 = Haunter:  5 *(^11) -- NOT ALPHA
+* A1|A4|A1|G2|SB|A1|A1           >>> Bonus Spawn1 = Haunter: 14 ■(^ 0) -- NOT ALPHA
+* A2|A1|A1|A2|G2|G1|SB           >>> Bonus Spawn3 = Haunter:  1 *(^ 3) -- NOT ALPHA
+* A2|A1|A2|A1|G3|SB|A1|A1        >>> Bonus Spawn1 = Haunter: 15 *(^11) -- NOT ALPHA
+* A2|A1|A3|G1|SB                 >>> Bonus Spawn1 = Haunter: 13 *(^11) -- NOT ALPHA
+* A2|A2|A1|A1|G2|G1|SB           >>> Bonus Spawn4 = Haunter:  7 *(^ 4) -- NOT ALPHA
+* A2|A2|A2|G1|G2|SB|A2           >>> Bonus Spawn2 = Haunter:  6 *(^ 7) -- NOT ALPHA
+* A3|A1|A1|A1|G1|G2|SB           >>> Bonus Spawn4 = Haunter: 17 ■(^ 0) -- NOT ALPHA
+* A3|A3|G1|G2|SB                 >>> Bonus Spawn2 = Haunter:  5 *(^ 3) -- NOT ALPHA
 ```  
 
-- The coordinates `(594.0, 145.2, 447.95)` are in `(x, z, y)` format. Each map is 1280 x 1280, and `(0, 0, 0)` is the top left of the map.
+- The coordinates `(341.2, 55.7, 371.04)` are in `(x, z, y)` format. Each map is 1280 x 1280, and `(0, 0, 0)` is the top left of the map.
 - Parameters show the size of the outbreak as well as which encounter tables it draws from.
 - Following the paths requires at least a basic understanding of how MMO permutation RNG works.
     - `A` is for advances. `A1` means to clear 1 Pokémon. `A2` means to clear 2 Pokémon at once.
@@ -39,4 +54,4 @@ Shiny: A1|A3|G1|G2|SB|A2 >>> Bonus Spawn2 = α-Voltorb-1: 2 (^3)
         - You can set a flag marker and travel at least 120 meters away. You can also fast travel to a nearby camp that is farther than that just to be sure.
     - `SB` is for start bonus. Clear everything remaining in the first wave in any way desired to start the bonus wave.
     - `Bonus Spawn3` in this case means that when the bonus wave spawns the first 4 Pokémon, the 3rd one is expected to be shiny.
-    - `α-Voltorb-1: 2 (^3)` denotes that this shiny required 2 shiny rolls and the final Pokémon will have a xor value of 3.
+    - `Haunter: 17 ■(^ 0)` denotes that this shiny required 17 shiny rolls and the final Pokémon will have a xor value of 0 (appears as square shiny in games that allow it).
