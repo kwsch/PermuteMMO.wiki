@@ -59,7 +59,7 @@ SpawnInfo { BaseCount = 8, BonusCount = 7, BaseTable = 12473008565705293290, Bon
 Done permuting area.
 ```  
 
-- The coordinates `(341.2, 55.7, 371.04)` are in `(x, y, z)` format. `y` is the distance off the ground and is not represented on a 2D map. Each map is 1280 x 1280 in the (x, z) direction, and `(0, 0, 0)` is the top left of the map.
+- The coordinates `(341.2, 55.7, 371.04)` are in `(x, y, z)` format. Look at the first and last coordinate values; `y` is the distance off the ground and is not represented on a 2D map. Each map is 1280 x 1280 in the (x, z) directions, and `(0, 0)` is the top left of the map.
 - SpawnInfo shows the size of the outbreak as well as which encounter tables it draws from.
 - Following the paths requires at least a basic understanding of how MMO permutation RNG works.
     - `A` is for advances. `A1` means to clear 1 Pokémon. `A2` means to clear 2 Pokémon at once.
