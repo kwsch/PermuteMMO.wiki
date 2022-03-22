@@ -50,5 +50,5 @@ SpawnInfo { BaseCount = 12, BonusCount = 0, BaseTable = 35, BonusTable = 0, Type
 * A1|A1|A1|A1|A4                 >>> Spawn1 = Clefairy (F): 25 *(^12) -- NOT ALPHA -- Timid, multi :(
 * A1|A2|A2|A1|A2                 >>> Spawn2 = Clefairy (F): 26 *(^ 1) -- NOT ALPHA -- Timid, multi :(
 ```
-- Paths that are marked as `Timid, multi :(` can still be possible if the first few spawns generate enough aggressive species or alpha Pokémon to multibattle. This is not tracked by the program and you will have to check yourself. In this case, a Mass Outbreak cannot spawn anything except the original species, so the last 4 paths are not possible through normal gameplay.
+- `Timid, multi :(` means the path requires multibattling with a timid species as the predominant spawn. This path can still be possible if the first few spawns generate enough aggressive species or alpha Pokémon to multibattle. This is not tracked by the program and you will have to check yourself. In this case, a Mass Outbreak cannot spawn anything except the original species, so the last 4 paths are not possible through normal gameplay.
 - `TIMID, NOT MULTI` means this is a possible path with a timid Pokémon.
