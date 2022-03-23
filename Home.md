@@ -3,16 +3,19 @@ Yes, CFW is needed to export data from RAM or savedata.
 
 # Inputs  
 - Your `main` savedata can be exported using any save manager. This is used to obtain accurate shiny rolls from Pokédex completion and Shiny Charm. Update this save file if you complete more Pokédex entries.
-- Your MMO block can be added in several ways. This must be from while you are in Jubilife Village.
-    - If you are exporting your `main` savedata each time, the program will fetch the save block from the save file if no `mmo.bin` exists.
-    - It is also possible to read the MMO block separately. Export block key `7799EB86` and name this `mmo.bin`.
+- Your MMO and MO block can be added in several ways. This must be from while you are in Jubilife Village.
+    - If you are exporting your `main` savedata each time, the program will fetch the save block from the save file if no `mmo.bin` or `mo.bin` exists.
+    - It is also possible to read these MMO blocks separately. Export block key `7799EB86` and name this `mmo.bin`. Export block key `1E0F1BA3` and name this `mo.bin`.
         ![image](https://user-images.githubusercontent.com/30205550/158843984-6313fdb5-9e80-4790-8d76-f88d4f4b5e5c.png)  
     - Dumping from RAM is not covered here. 
 
-- Place your `main` savedata and optional `mmo.bin` in the directory like so.  
+- Your MO block and MMO block can be exported as a combined file named `combo.bin`. This should include the `0x190` bytes of the MO block immediately followed by the `0x3980` bytes of the MMO block. This is only available if dumped from RAM, which is not covered here.
+
+- Place your `main` savedata and optional `mmo.bin`/`mo.bin` or `combo.bin` in the directory like so.  
 
     ![image](https://user-images.githubusercontent.com/30205550/158839586-10cc1145-a09a-42e6-84d7-424281983526.png)
 
+- The program first checks for the presence of the `combo.bin` file, then the `mmo.bin` and `mo.bin` files, then pulls from the save file.
 
 # Interpreting Output  
 Example output from PermuteMMO:
@@ -28,7 +31,7 @@ SpawnInfo { BaseCount = 10, BonusCount = 7, BaseTable = 11703510605404349505, Bo
 * A2|A4                          >>> Spawn3 = Bronzor: 17 *(^ 3) -- NOT ALPHA
 ```  
 
-- The coordinates `(754.6, 44.0, 568.85)` are in `(x, y, z)` format. Look at the first and last coordinate values; `y` is the distance off the ground and is not represented on a 2D map. Each map is 1280 x 1280 in the (x, z) directions, and `(0, 0)` is the top left of the map.
+- The coordinates `(754.6, 44.0, 568.85)` are in `(x, y, z)` format. Look at the first and last coordinate values; `y` is the distance off the ground and is not represented on a 2D map. Each map is 1024 x 1024 in the (x, z) directions, and `(0, 0)` is the top left of the map.
 - SpawnInfo shows the size of the outbreak as well as which encounter tables it draws from.
 - Following the paths requires at least a basic understanding of how MMO permutation RNG works.
     - `A` is for advances. `A1` means to clear 1 Pokémon. `A2` means to clear 2 Pokémon at once.
