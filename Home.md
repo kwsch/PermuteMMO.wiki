@@ -7,9 +7,9 @@ Yes, CFW is needed to export data from RAM or savedata.
     - If you are exporting your `main` savedata each time, the program will fetch the save block from the save file if no `mmo.bin` or `mo.bin` exists.
     - It is also possible to read these MMO blocks separately. Export block key `7799EB86` and name this `mmo.bin`. Export block key `1E0F1BA3` and name this `mo.bin`.  
         ![image](https://user-images.githubusercontent.com/30205550/158843984-6313fdb5-9e80-4790-8d76-f88d4f4b5e5c.png)  
-    - Dumping from RAM is not covered here. 
 
-- Your MO block and MMO block can be exported as a combined file named `combo.bin`. This should include the `0x190` bytes of the MO block immediately followed by the `0x3980` bytes of the MMO block. This is only available if dumped from RAM, which is not covered here.
+    - Your MO block and MMO block can be exported as a combined file named `combo.bin`. This should include the `0x190` bytes of the MO block immediately followed by the `0x3980` bytes of the MMO block. This is only available if dumped from RAM, which is not covered here.
+    - Dumping from RAM is not covered here. 
 
 - Place your `main` savedata and optional `mmo.bin`/`mo.bin` or `combo.bin` in the directory like so.  
 
