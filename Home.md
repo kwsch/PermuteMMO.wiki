@@ -27,6 +27,9 @@ Yes, CFW is needed to export data from RAM or savedata.
       "BonusTable": "0x4D93B808270B420B"
     }
     ```
+    - Leave BonusTable as 0 for no bonus table.
+    - Leave both BaseTable and BonusTable as 0 to simulate a regular MO.
+
 
 # Interpreting Output  
 Example output from PermuteMMO:
