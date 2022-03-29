@@ -9,7 +9,6 @@ Yes, CFW is needed to export data from RAM or savedata.
         ![image](https://user-images.githubusercontent.com/30205550/158843984-6313fdb5-9e80-4790-8d76-f88d4f4b5e5c.png)  
 
     - Your MO block and MMO block can be exported as a combined file named `combo.bin`. This should include the `0x190` bytes of the MO block immediately followed by the `0x3980` bytes of the MMO block. This is only available if dumped from RAM, which is not covered here.
-    - Dumping from RAM is not covered here. 
 
 - Place your `main` savedata and optional `mmo.bin`/`mo.bin` or `combo.bin` in the directory like so.  
 
@@ -19,7 +18,7 @@ Yes, CFW is needed to export data from RAM or savedata.
 - It is possible to have the program check a single spawner by adding a file named `spawner.json` into the directory. It should be formatted thusly:  
     ```
     {
-      "Seed": 16045686375800883966,
+      "Seed": "16045686375800883966",
       "Species": 393,
       "BaseCount": 10,
       "BaseTable": "0xD50704A9B3BC059C",
