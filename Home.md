@@ -14,7 +14,6 @@ Yes, CFW is needed to export data from RAM or savedata.
 
     ![image](https://user-images.githubusercontent.com/30205550/158839586-10cc1145-a09a-42e6-84d7-424281983526.png)
 
-- The program first checks for the presence of the `combo.bin` file, then the `mmo.bin` and `mo.bin` files, then pulls from the save file.
 - It is possible to have the program check a single spawner by adding a file named `spawner.json` into the directory. It should be formatted thusly:  
     ```
     {
@@ -29,6 +28,7 @@ Yes, CFW is needed to export data from RAM or savedata.
     - Leave BonusTable as 0 for no bonus table.
     - Leave both BaseTable and BonusTable as 0 to simulate a regular MO.
 
+- The program first checks for the presence of the `spawner.json file,` then `combo.bin` file, then the `mmo.bin` and `mo.bin` files, then pulls from the save file.
 
 # Interpreting Output  
 Example output from PermuteMMO:
