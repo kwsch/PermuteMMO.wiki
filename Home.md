@@ -25,8 +25,10 @@ Yes, CFW is needed to export data from RAM or savedata.
       "BonusTable": "0x4D93B808270B420B"
     }
     ```
+    - For MMOs, find the encounter table hashes in [Encounters_NHO.txt](https://gist.github.com/Lusamine/eaf012b35bfde9c15905c811d5d8fb5a) and fill it in for the BaseTable and BonusTable.
     - Leave BonusTable as 0 for no bonus table.
     - Leave both BaseTable and BonusTable as 0 to simulate a regular MO.
+
 
 - The program first checks for the presence of the `spawner.json` file, then `combo.bin` file, then the `mmo.bin` and `mo.bin` files, then pulls from the save file.
 
