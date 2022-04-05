@@ -35,6 +35,15 @@ Yes, CFW is needed to export data from RAM or savedata.
 # Interpreting Output  
 Example output from PermuteMMO:
 ```
+Spawner 6 at (777.0, 62.9, 473.28) shows Kricketot
+SpawnInfo { BaseCount = 8, BonusCount = 7, BaseTable = 10966396905780186375, BonusTable = 17605661661388701891, Type = MMO, HasBase = True, HasBonus = True }
+* A1|A1|A1|A3|G1|SB                     >>> Bonus Spawn3 = Kricketune (F):  9 * 31/11/08/30/31/31 Jolly   -- NOT ALPHA -- Timid, multi :(
+* A1|A2|A1|G1|G1|SB                     >>> Bonus Spawn4 = Kricketune (M):  3 * 13/31/31/12/02/31 Relaxed -- NOT ALPHA -- Timid, multi :(
+* A4|G2|SB|A2|A1                        >>> Bonus Spawn1 = Kricketune (F):  6 * 31/03/31/14/31/02 Hardy   -- NOT ALPHA -- Timid, multi :(
+* A4|G2|SB|A2|A2                        >>> Bonus Spawn1 = Kricketune (F):  6 * 31/03/31/14/31/02 Hardy   -- NOT ALPHA -- Timid, multi :(
+* A4|G2|SB|A2|A3                        >>> Bonus Spawn1 = Kricketune (F):  6 * 31/03/31/14/31/02 Hardy   -- NOT ALPHA -- Timid, multi :(
+* A4|G2|SB|A2|A4                        >>> Bonus Spawn1 = Kricketune (F):  6 * 31/03/31/14/31/02 Hardy   -- NOT ALPHA -- Timid, multi :(
+
 Spawner 10 at (242.4, 30.5, 699.27) shows Luxio
 SpawnInfo { BaseCount = 10, BonusCount = 7, BaseTable = 12367772037567021090, BonusTable = 14695981039346656837, Type = MMO, HasBase = True, HasBonus = False }
 * A2|A1|A1|A1|A1                        >>> Spawn1 = α-Luxio (M): 13 * 31/31/31/20/14/21 Quiet
@@ -60,7 +69,7 @@ SpawnInfo { BaseCount = 10, BonusCount = 6, BaseTable = 6627782194349216811, Bon
         - This refers to the mechanic where if the first wave of the outbreak has fewer than 4 Pokémon remaining, leaving the area and returning advances the seed for ghost spawns that are not populated in game.
         - You can set a flag marker and travel at least 120 meters away. You can also fast travel to a nearby camp that is farther than that just to be sure.
     - `SB` is for start bonus. Clear everything remaining in the first wave in any way desired to start the bonus wave.
-    - `Bonus Spawn3` in this case means that when the bonus wave spawns the first 4 Pokémon, the 3rd one is expected to be shiny.
+    - `Bonus Spawn3` means that when the bonus wave spawns the first 4 Pokémon, the 3rd one is expected to be shiny.
     - `Stantler (M): 14 *` denotes that this is a shiny Stantler that required 14 shiny rolls and the final Pokémon will be a star shiny in games with star/square differentiation. A `■` means it can appear as square shiny in hypothetical future games that allow it.
 
 ```
