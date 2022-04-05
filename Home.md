@@ -45,14 +45,14 @@ SpawnInfo { BaseCount = 8, BonusCount = 7, BaseTable = 10966396905780186375, Bon
 * A4|G2|SB|A2|A4                        >>> Bonus Spawn1 = Kricketune (F):  6 * 31/03/31/14/31/02 Hardy   -- NOT ALPHA -- Timid, multi :(
 
 Spawner 10 at (242.4, 30.5, 699.27) shows Luxio
-SpawnInfo { BaseCount = 10, BonusCount = 7, BaseTable = 12367772037567021090, BonusTable = 14695981039346656837, Type = MMO, HasBase = True, HasBonus = False }
+SpawnInfo { BaseCount = 10, BonusCount = 0, BaseTable = 12367772037567021090, BonusTable = 0, Type = MMO, HasBase = True, HasBonus = False }
 * A2|A1|A1|A1|A1                        >>> Spawn1 = α-Luxio (M): 13 * 31/31/31/20/14/21 Quiet
 * A2|A1|A1|A1|A2                        >>> Spawn1 = α-Luxio (M): 13 * 31/31/31/20/14/21 Quiet
 * A2|A1|A1|A1|A3                        >>> Spawn1 = α-Luxio (M): 13 * 31/31/31/20/14/21 Quiet
 * A2|A1|A1|A1|A4                        >>> Spawn1 = α-Luxio (M): 13 * 31/31/31/20/14/21 Quiet
 
 Spawner 12 at (399.6, 36.0, 845.15) shows Stantler
-SpawnInfo { BaseCount = 10, BonusCount = 6, BaseTable = 6627782194349216811, BonusTable = 14695981039346656837, Type = MMO, HasBase = True, HasBonus = False }
+SpawnInfo { BaseCount = 10, BonusCount = 0, BaseTable = 6627782194349216811, BonusTable = 0, Type = MMO, HasBase = True, HasBonus = False }
 * A1|A4|A1                              >>> Spawn1 = Stantler (M): 14 * 26/00/21/30/04/02 Serious -- NOT ALPHA -- Timid, multi :(
 * A1|A4|A2                              >>> Spawn1 = Stantler (M): 14 * 26/00/21/30/04/02 Serious -- NOT ALPHA -- Timid, multi :(
 * A1|A4|A3                              >>> Spawn1 = Stantler (M): 14 * 26/00/21/30/04/02 Serious -- NOT ALPHA -- Timid, multi :(
