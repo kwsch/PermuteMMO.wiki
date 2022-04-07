@@ -61,7 +61,7 @@ SpawnInfo { BaseCount = 9, BonusCount = 6, BaseTable = 16058610644841075940, Bon
 
 Spawner 9 at (357.6, 28.4, 604.47) shows Mime Jr.
 SpawnInfo { BaseCount = 10, BonusCount = 7, BaseTable = 4906894976004192503, BonusTable = 2245380946159215571, Type = MMO, HasBase = True, HasBonus = True }
-* A1|A1|A1|A1|A1|A1|G2|SB               >>> Bonus Spawn2 = Mr.Mime (M):  4 * 31/31/31/19/11/31 Adamant -- NOT ALPHA -- Skittish: Single advances!
+* A1|A1|A1|A1|A1|A1|G2|SB               >>> Bonus Spawn2 = Mr.Mime (M):  4 * 31/31/31/19/11/31 Adamant -- NOT ALPHA -- Single advances!
 
 Spawner 11 at (399.6, 36.0, 845.15) shows Starly
 SpawnInfo { BaseCount = 9, BonusCount = 7, BaseTable = 13216515746133562300, BonusTable = 11383613788447320995, Type = MMO, HasBase = True, HasBonus = True }
