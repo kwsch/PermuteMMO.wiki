@@ -35,31 +35,43 @@ Yes, CFW is needed to export data from RAM or savedata.
 # Interpreting Output  
 Example output from PermuteMMO:
 ```
-Spawner 6 at (777.0, 62.9, 473.28) shows Kricketot
-SpawnInfo { BaseCount = 8, BonusCount = 7, BaseTable = 10966396905780186375, BonusTable = 17605661661388701891, Type = MMO, HasBase = True, HasBonus = True }
-* A1|A1|A1|A3|G1|SB                     >>> Bonus Spawn3 = Kricketune (F):  9 * 31/11/08/30/31/31 Jolly   -- NOT ALPHA -- Timid, multi :(
-* A1|A2|A1|G1|G1|SB                     >>> Bonus Spawn4 = Kricketune (M):  3 * 13/31/31/12/02/31 Relaxed -- NOT ALPHA -- Timid, multi :(
-* A4|G2|SB|A2|A1                        >>> Bonus Spawn1 = Kricketune (F):  6 * 31/03/31/14/31/02 Hardy   -- NOT ALPHA -- Timid, multi :(
-* A4|G2|SB|A2|A2                        >>> Bonus Spawn1 = Kricketune (F):  6 * 31/03/31/14/31/02 Hardy   -- NOT ALPHA -- Timid, multi :(
-* A4|G2|SB|A2|A3                        >>> Bonus Spawn1 = Kricketune (F):  6 * 31/03/31/14/31/02 Hardy   -- NOT ALPHA -- Timid, multi :(
-* A4|G2|SB|A2|A4                        >>> Bonus Spawn1 = Kricketune (F):  6 * 31/03/31/14/31/02 Hardy   -- NOT ALPHA -- Timid, multi :(
+Spawner 8 at (617.0, 37.3, 698.3) shows Scyther
+SpawnInfo { BaseCount = 9, BonusCount = 6, BaseTable = 16058610644841075940, BonusTable = 3326577062020397902, Type = MMO, HasBase = True, HasBonus = True }
+* A1|A1|A1|A1|A2|G1|G1|SB|A2            >>> Bonus Spawn2 = α-Kleavor (F):  7 * 31/05/31/31/16/31 Mild
+* A1|A1|A1|A1|A2|G1|G1|SB|A3            >>> Bonus Spawn2 = α-Kleavor (F):  7 * 31/05/31/31/16/31 Mild
+* A1|A1|A1|A1|A2|G1|G1|SB|A4            >>> Bonus Spawn2 = α-Kleavor (F):  7 * 31/05/31/31/16/31 Mild
+* A1|A2|A2|G1|G2|SB|A1|A1               >>> Bonus Spawn1 = α-Kleavor (F): 11 * 09/31/07/31/31/31 Naive
+* A1|A2|A2|G1|G2|SB|A1|A2               >>> Bonus Spawn1 = α-Kleavor (F): 11 * 09/31/07/31/31/31 Naive
+* A1|A2|A2|G1|G2|SB|A1|A3               >>> Bonus Spawn1 = α-Kleavor (F): 11 * 09/31/07/31/31/31 Naive
+* A1|A2|A2|G1|G2|SB|A1|A4               >>> Bonus Spawn1 = α-Kleavor (F): 11 * 09/31/07/31/31/31 Naive
+* A1|A3|A1|G2|SB                        >>> Bonus Spawn3 = α-Kleavor (M): 14 * 31/31/25/04/31/31 Adamant
+* A2|A1|A1|A1|G1|G1|SB                  >>> Bonus Spawn4 = α-Kleavor (F): 10 * 31/31/31/31/13/31 Careful
+* A2|A2                                 >>> Spawn2 = Scyther (M):  8 * 03/00/07/08/26/20 Bold    -- NOT ALPHA
+* A2|A2|A2|SB|A1|A1                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest
+* A2|A2|A2|SB|A1|A2                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest
+* A2|A2|A2|SB|A1|A3                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest
+* A2|A2|A2|SB|A1|A4                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest
+* A2|A3                                 >>> Spawn2 = Scyther (M):  8 * 03/00/07/08/26/20 Bold    -- NOT ALPHA
+* A2|A4                                 >>> Spawn2 = Scyther (M):  8 * 03/00/07/08/26/20 Bold    -- NOT ALPHA
+* A3|A1|A1|G2|SB                        >>> Bonus Spawn3 = α-Kleavor (M):  2 * 10/12/31/31/31/31 Docile
+* A3|A1|A2|SB|A2                        >>> Bonus Spawn2 = α-Kleavor (F): 11 * 31/31/08/31/31/15 Bold
+* A3|A1|A2|SB|A3                        >>> Bonus Spawn2 = α-Kleavor (F): 11 * 31/31/08/31/31/15 Bold
+* A3|A1|A2|SB|A4                        >>> Bonus Spawn2 = α-Kleavor (F): 11 * 31/31/08/31/31/15 Bold
+* A3|A3|SB                              >>> Bonus Spawn4 = α-Kleavor (M):  4 * 20/31/31/31/31/30 Naughty
 
-Spawner 10 at (242.4, 30.5, 699.27) shows Luxio
-SpawnInfo { BaseCount = 10, BonusCount = 0, BaseTable = 12367772037567021090, BonusTable = 0, Type = MMO, HasBase = True, HasBonus = False }
-* A2|A1|A1|A1|A1                        >>> Spawn1 = α-Luxio (M): 13 * 31/31/31/20/14/21 Quiet
-* A2|A1|A1|A1|A2                        >>> Spawn1 = α-Luxio (M): 13 * 31/31/31/20/14/21 Quiet
-* A2|A1|A1|A1|A3                        >>> Spawn1 = α-Luxio (M): 13 * 31/31/31/20/14/21 Quiet
-* A2|A1|A1|A1|A4                        >>> Spawn1 = α-Luxio (M): 13 * 31/31/31/20/14/21 Quiet
+Spawner 9 at (357.6, 28.4, 604.47) shows Mime Jr.
+SpawnInfo { BaseCount = 10, BonusCount = 7, BaseTable = 4906894976004192503, BonusTable = 2245380946159215571, Type = MMO, HasBase = True, HasBonus = True }
+* A1|A1|A1|A1|A1|A1|G2|SB               >>> Bonus Spawn2 = Mr.Mime (M):  4 * 31/31/31/19/11/31 Adamant -- NOT ALPHA -- Skittish: Single advances!
 
-Spawner 12 at (399.6, 36.0, 845.15) shows Stantler
-SpawnInfo { BaseCount = 10, BonusCount = 0, BaseTable = 6627782194349216811, BonusTable = 0, Type = MMO, HasBase = True, HasBonus = False }
-* A1|A4|A1                              >>> Spawn1 = Stantler (M): 14 * 26/00/21/30/04/02 Serious -- NOT ALPHA -- Timid, multi :(
-* A1|A4|A2                              >>> Spawn1 = Stantler (M): 14 * 26/00/21/30/04/02 Serious -- NOT ALPHA -- Timid, multi :(
-* A1|A4|A3                              >>> Spawn1 = Stantler (M): 14 * 26/00/21/30/04/02 Serious -- NOT ALPHA -- Timid, multi :(
-* A1|A4|A4                              >>> Spawn1 = Stantler (M): 14 * 26/00/21/30/04/02 Serious -- NOT ALPHA -- Timid, multi :(
+Spawner 11 at (399.6, 36.0, 845.15) shows Starly
+SpawnInfo { BaseCount = 9, BonusCount = 7, BaseTable = 13216515746133562300, BonusTable = 11383613788447320995, Type = MMO, HasBase = True, HasBonus = True }
+* A1|A1|A1|A2|G1|SB|A2|A1               >>> Bonus Spawn1 = α-Starly (M):  7 ■ 31/31/31/11/31/06 Calm    -- Skittish: Aggressive!
+* A1|A1|A1|A2|G1|SB|A2|A2               >>> Bonus Spawn1 = α-Starly (M):  7 ■ 31/31/31/11/31/06 Calm    -- Skittish: Aggressive!
+* A1|A1|A1|A2|G1|SB|A2|A3               >>> Bonus Spawn1 = α-Starly (M):  7 ■ 31/31/31/11/31/06 Calm    -- Skittish: Aggressive!
+* A1|A1|A1|A2|G1|SB|A2|A4               >>> Bonus Spawn1 = α-Starly (M):  7 ■ 31/31/31/11/31/06 Calm    -- Skittish: Aggressive!
 ```  
 
-- The coordinates `(242.4, 30.5, 699.27)` are in `(x, y, z)` format. Look at the first and last coordinate values; `y` is the distance off the ground and is not represented on a 2D map. Each map is 1024 x 1024 in the (x, z) directions, and `(0, 0)` is the top left of the map.
+- The coordinates `(617.0, 37.3, 698.3)` are in `(x, y, z)` format. Look at the first and last coordinate values; `y` is the distance off the ground and is not represented on a 2D map. Each map is 1024 x 1024 in the (x, z) directions, and `(0, 0)` is the top left of the map.
 - SpawnInfo shows the size of the outbreak as well as which encounter tables it draws from.
 - Following the paths requires at least a basic understanding of how MMO permutation RNG works.
     - `A` is for advances. `A1` means to clear 1 Pokémon. `A2` means to clear 2 Pokémon at once.
@@ -70,17 +82,7 @@ SpawnInfo { BaseCount = 10, BonusCount = 0, BaseTable = 6627782194349216811, Bon
         - You can set a flag marker and travel at least 120 meters away. You can also fast travel to a nearby camp that is farther than that just to be sure.
     - `SB` is for start bonus. Clear everything remaining in the first wave in any way desired to start the bonus wave.
     - `Bonus Spawn3` means that when the bonus wave spawns the first 4 Pokémon, the 3rd one is expected to be shiny.
-    - `Stantler (M): 14 *` denotes that this is a shiny Stantler that required 14 shiny rolls and the final Pokémon will be a star shiny in games with star/square differentiation. A `■` means it can appear as square shiny in hypothetical future games that allow it.
-
-```
-Spawner 8 at (500.1, 30.3, 625.17) shows Mime Jr.
-SpawnInfo { BaseCount = 10, BonusCount = 6, BaseTable = 4906894976004192503, BonusTable = 2245380946159215571, Type = MMO, HasBase = True, HasBonus = True }
-* A1|A1|A1|A1|A1|A1|G3|SB|A1            >>> Bonus Spawn1 = Mr.Mime (F):  4 * 17/31/31/31/09/27 Bold    -- NOT ALPHA -- TIMID, NOT MULTI
-* A1|A1|A1|A1|A1|A1|G3|SB|A2            >>> Bonus Spawn1 = Mr.Mime (F):  4 * 17/31/31/31/09/27 Bold    -- NOT ALPHA -- Timid, multi :(
-* A1|A1|A1|A1|A1|A1|G3|SB|A3            >>> Bonus Spawn1 = Mr.Mime (F):  4 * 17/31/31/31/09/27 Bold    -- NOT ALPHA -- Timid, multi :(
-* A1|A1|A1|A1|A1|A1|G3|SB|A4            >>> Bonus Spawn1 = Mr.Mime (F):  4 * 17/31/31/31/09/27 Bold    -- NOT ALPHA -- Timid, multi :(
-* A1|A1|A1|A1|A3|G2|SB                  >>> Bonus Spawn3 = Mr.Mime (F): 16 * 03/31/31/25/31/09 Timid   -- NOT ALPHA -- Timid, multi :(
-* A1|A1|A1|A3|G1|SB                     >>> Bonus Spawn1 = Mr.Mime (F):  7 * 30/31/21/31/31/08 Relaxed -- NOT ALPHA -- Timid, multi :(
-```
-- `Timid, multi :(` means the path requires multibattling with a timid species as the predominant spawn. This path can still be possible if the first few spawns generate enough aggressive species or alpha Pokémon to multibattle. This is not tracked by the program and you will have to check yourself. In this case, a Mass Outbreak cannot spawn anything except the original species, so the last 4 paths are not possible through normal gameplay.
-- `TIMID, NOT MULTI` means this is a possible path with a timid Pokémon.
+    - `α-Starly (M):  7 ■` denotes that this is a shiny alpha Starly that required 7 shiny rolls and the final Pokémon will be a square shiny in games with star/square differentiation. A `*` means it will appear as star shiny instead. LA has only one shiny type so this is not visible.
+- `Skittish` refers to a Pokémon that will run away when frightened and cannot be multibattled with other skittish Pokémon.
+    - `Skittish: Single advances!` means this is a path that can be traversed by catching all the skittish Pokémon one by one.
+    - `Skittish: Aggressive!` means that this path has enough aggressive species (e.g. evolved species or alpha species) to allow for multibattling. Any number of aggressive species can be multibattled with one skittish Pokémon by throwing items at the skittish Pokémon, attracting the attention of the aggressive Pokémon, and sending out your own Pokémon.
