@@ -85,4 +85,5 @@ SpawnInfo { BaseCount = 9, BonusCount = 7, BaseTable = 13216515746133562300, Bon
     - `α-Starly (M):  7 ■` denotes that this is a shiny alpha Starly that required 7 shiny rolls and the final Pokémon will be a square shiny in games with star/square differentiation. A `*` means it will appear as star shiny instead. LA has only one shiny type so this is not visible.
 - `Skittish` refers to a Pokémon that will run away when frightened and cannot be multibattled with other skittish Pokémon.
     - `Skittish: Aggressive!` means that this path has enough aggressive species (e.g. evolved species or alpha species) to allow for multibattling. Any number of aggressive species can be multibattled with one skittish Pokémon by throwing items at the skittish Pokémon, attracting the attention of the aggressive Pokémon, and sending out your own Pokémon.
-- `Single advances!` means this is a path that can be traversed by catching all the Pokémon one by one.
+    - `Skittish: Single advances!` means that this path can be traversed by catching all the skittish Pokémon one by one.
+- `Single advances!` by itself means this is a path that can be traversed by catching all the Pokémon one by one.
