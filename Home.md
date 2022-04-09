@@ -46,13 +46,13 @@ SpawnInfo { BaseCount = 9, BonusCount = 6, BaseTable = 16058610644841075940, Bon
 * A1|A2|A2|G1|G2|SB|A1|A4               >>> Bonus Spawn1 = α-Kleavor (F): 11 * 09/31/07/31/31/31 Naive
 * A1|A3|A1|G2|SB                        >>> Bonus Spawn3 = α-Kleavor (M): 14 * 31/31/25/04/31/31 Adamant
 * A2|A1|A1|A1|G1|G1|SB                  >>> Bonus Spawn4 = α-Kleavor (F): 10 * 31/31/31/31/13/31 Careful
-* A2|A2                                 >>> Spawn2 = Scyther (M):  8 * 03/00/07/08/26/20 Bold    -- NOT ALPHA
-* A2|A2|A2|SB|A1|A1                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest
-* A2|A2|A2|SB|A1|A2                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest
-* A2|A2|A2|SB|A1|A3                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest
-* A2|A2|A2|SB|A1|A4                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest
-* A2|A3                                 >>> Spawn2 = Scyther (M):  8 * 03/00/07/08/26/20 Bold    -- NOT ALPHA
-* A2|A4                                 >>> Spawn2 = Scyther (M):  8 * 03/00/07/08/26/20 Bold    -- NOT ALPHA
+* A2|A2                                 >>>       Spawn2 =   Scyther (M):  8 * 03/00/07/08/26/20 Bold    -- NOT ALPHA
+* -> -> A2|SB|A1|A1                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest  ~~ Chain result!
+* -> -> A2|SB|A1|A2                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest  ~~ Chain result!
+* -> -> A2|SB|A1|A3                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest  ~~ Chain result!
+* -> -> A2|SB|A1|A4                     >>> Bonus Spawn1 = α-Kleavor (M):  5 * 31/31/31/10/31/07 Modest  ~~ Chain result!
+* A2|A3                                 >>>       Spawn2 =   Scyther (M):  8 * 03/00/07/08/26/20 Bold    -- NOT ALPHA
+* A2|A4                                 >>>       Spawn2 =   Scyther (M):  8 * 03/00/07/08/26/20 Bold    -- NOT ALPHA
 * A3|A1|A1|G2|SB                        >>> Bonus Spawn3 = α-Kleavor (M):  2 * 10/12/31/31/31/31 Docile
 * A3|A1|A2|SB|A2                        >>> Bonus Spawn2 = α-Kleavor (F): 11 * 31/31/08/31/31/15 Bold
 * A3|A1|A2|SB|A3                        >>> Bonus Spawn2 = α-Kleavor (F): 11 * 31/31/08/31/31/15 Bold
@@ -87,3 +87,12 @@ SpawnInfo { BaseCount = 9, BonusCount = 7, BaseTable = 13216515746133562300, Bon
     - `Skittish: Aggressive!` means that this path has enough aggressive species (e.g. evolved species or alpha species) to allow for multibattling. Any number of aggressive species can be multibattled with one skittish Pokémon by throwing items at the skittish Pokémon, attracting the attention of the aggressive Pokémon, and sending out your own Pokémon.
     - `Skittish: Single advances!` means that this path can be traversed by catching all the skittish Pokémon one by one.
 - `Single advances!` by itself means this is a path that can be traversed by catching all the Pokémon one by one.
+- "Chain result!" indicates a path that will yield multiple results if traversed. In this case, the `A2|A2` will yield a shiny Scyther, and any of the 4 following paths will yield a shiny alpha Kleavor.
+
+```
+* A1|A2|A2|A3|A3                        >>>       Spawn1 =   Tangela (M):  6 * 30/03/31/21/18/10 Hasty   -- NOT ALPHA ~~ Spawns multiple results!
+* A1|A2|A2|A3|A3                        >>>       Spawn3 =   Tangela (M):  6 * 07/03/19/01/10/16 Gentle  -- NOT ALPHA ~~ Spawns multiple results!
+* A1|A2|A2|A3|A4                        >>>       Spawn1 =   Tangela (M):  6 * 30/03/31/21/18/10 Hasty   -- NOT ALPHA ~~ Spawns multiple results!
+* A1|A2|A2|A3|A4                        >>>       Spawn3 =   Tangela (M):  6 * 07/03/19/01/10/16 Gentle  -- NOT ALPHA ~~ Spawns multiple results!
+```
+- Any path marked as "Spawns multiple results!" will spawn multiple shiny Pokémon in a single batch.
