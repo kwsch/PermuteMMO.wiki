@@ -87,7 +87,7 @@ SpawnInfo { BaseCount = 9, BonusCount = 7, BaseTable = 13216515746133562300, Bon
     - `Skittish: Aggressive!` means that this path has enough aggressive species (e.g. evolved species or alpha species) to allow for multibattling. Any number of aggressive species can be multibattled with one skittish Pokémon by throwing items at the skittish Pokémon, attracting the attention of the aggressive Pokémon, and sending out your own Pokémon.
     - `Skittish: Single advances!` means that this path can be traversed by catching all the skittish Pokémon one by one.
 - `Single advances!` by itself means this is a path that can be traversed by catching all the Pokémon one by one.
-- "Chain result!" indicates a path that will yield multiple results if traversed. In this case, the `A2|A2` will yield a shiny Scyther, and any of the 4 following paths will yield a shiny alpha Kleavor.
+- `Chain result!` indicates a path that will yield multiple results if traversed. In this case, the `A2|A2` will yield a shiny Scyther, and any of the 4 following paths will yield a shiny alpha Kleavor.
 
 ```
 * A1|A2|A2|A3|A3                        >>>       Spawn1 =   Tangela (M):  6 * 30/03/31/21/18/10 Hasty   -- NOT ALPHA ~~ Spawns multiple results!
