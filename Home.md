@@ -54,8 +54,8 @@ Following the paths requires at least a basic understanding of how MMO permutati
     - Timid species such as Starly cannot be multi-battled with each other, but they can be pulled into battle with aggressive Pokémon.  Some conditionally-aggressive Pokémon can be multi-battled if stunned with items prior to sending out your Pokémon.
 - `S` is for scaring timid Pokémon and then fast traveling to a camp. When a timid Pokémon is scared, a red "!" will appear above its head and then it will run away. You will need to fast travel right as they are running away.
 - `G` is for ghost spawns. `G2` in this case means to remove 2 spawns in any way (when the first wave is down to the last 4 spawns, multi-battling no longer matters), leave, and return.
-        - This refers to the mechanic where if the first wave of the outbreak has fewer than 4 Pokémon remaining, leaving the area and returning advances the seed for ghost spawns that are not populated in game.
-        - You can set a flag marker and travel at least 120 meters away. You can also fast travel to a nearby camp that is farther than that just to be sure.
+    - This refers to the mechanic where if the first wave of the outbreak has fewer than 4 Pokémon remaining, leaving the area and returning advances the seed for ghost spawns that are not populated in game.
+    - You can set a flag marker and travel at least 120 meters away. You can also fast travel to a nearby camp that is farther than that just to be sure.
 - `CR` is for "clear remaining". Clear everything remaining in the first wave in any way desired to start the bonus wave.
 - `Bonus Spawn3` means that when the bonus wave spawns the first 4 Pokémon, the 3rd one is expected to be shiny.
 - `α-Gengar (F):  4 ■` denotes that this is a shiny alpha Gengar that required 4 shiny rolls and the final Pokémon will be a square shiny in games with star/square differentiation. A `*` means it will appear as star shiny instead. LA has only one shiny type so this is not visible.
