@@ -67,7 +67,7 @@ Following the paths requires at least a basic understanding of how MMO permutati
 * A1|A2|A2|A3|A4                        >>>       Spawn1 =   Tangela (M):  6 * 30/03/31/21/18/10 Hasty   -- NOT ALPHA ~~ Spawns multiple results!
 * A1|A2|A2|A3|A4                        >>>       Spawn3 =   Tangela (M):  6 * 07/03/19/01/10/16 Gentle  -- NOT ALPHA ~~ Spawns multiple results!
 ```  
-- Any path marked as "Spawns multiple results!" will spawn multiple shiny Pokémon in a single batch.
+- Any path marked as `Spawns multiple results!` will spawn multiple shiny Pokémon in a single batch.
 
 
 ```
