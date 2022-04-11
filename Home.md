@@ -59,7 +59,7 @@ Following the paths requires at least a basic understanding of how MMO permutati
 - `CR` is for "clear remaining". Clear everything remaining in the first wave in any way desired to start the bonus wave.
 - `Bonus Spawn3` means that when the bonus wave spawns the first 4 Pokémon, the 3rd one is expected to be shiny.
 - `α-Gengar (F):  4 ■` denotes that this is a shiny alpha Gengar that required 4 shiny rolls and the final Pokémon will be a square shiny in games with star/square differentiation. A `*` means it will appear as star shiny instead. LA has only one shiny type so this is not visible.
-- `Chain result!` indicates a path that will yield multiple results if traversed. In this case, the `A1|A1|A1|A2` will yield a shiny alpha Gengar, and the continuine the path with `G1|G1|CR|A4` will yield a second shiny alpha Gengar.
+- `Chain result!` indicates a path that will yield multiple results if traversed. In this case, the `A1|A1|A1|A2` will yield a shiny alpha Gengar, and then continuing the path with `G1|G1|CR|A4` will yield a second shiny alpha Gengar.
 
 ```
 * A1|A2|A2|A3|A3                        >>>       Spawn1 =   Tangela (M):  6 * 30/03/31/21/18/10 Hasty   -- NOT ALPHA ~~ Spawns multiple results!
