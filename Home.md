@@ -52,7 +52,7 @@ Following the paths requires at least a basic understanding of how MMO permutati
 - `A` is for advances. `A1` means to clear 1 Pokémon. `A2` means to clear 2 Pokémon at once.
     - For multiple advances, it is suggested to engage Pokémon in battle and either defeat or capture multiple before leaving the battle.
     - Timid species such as Starly cannot be multi-battled with each other, but they can be pulled into battle with aggressive Pokémon.  Some conditionally-aggressive Pokémon can be multi-battled if stunned with items prior to sending out your Pokémon.
-- `S` is for scaring timid Pokémon and then fast traveling to a camp. When a timid Pokémon is scared, a red "!" will appear above its head and then it will run away. You will need to fast travel right as they are running away.
+- `S` is for scaring timid Pokémon and then fast traveling to a camp. When a timid Pokémon is scared, a red "!" will appear above its head and then it will run away. You will need to fast travel right as they are running away. Here are [two examples](https://imgur.com/a/Pthp6mD).
 - `G` is for ghost spawns. `G2` in this case means to remove 2 spawns in any way (when the first wave is down to the last 4 spawns, multi-battling no longer matters), leave, and return.
     - This refers to the mechanic where if the first wave of the outbreak has fewer than 4 Pokémon remaining, leaving the area and returning advances the seed for ghost spawns that are not populated in game.
     - You can set a flag marker and travel at least 120 meters away. You can also fast travel to a nearby camp that is farther than that just to be sure.
