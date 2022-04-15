@@ -58,7 +58,7 @@ Following the paths requires at least a basic understanding of how MMO permutati
     - LA does not have square/star shinies. This is only for potential future games in case they have star/square shinies.
 
 ### Further Notes  
-- `Chain result!` indicates a path that will yield multiple results if traversed. In this case, the `A1|A1|A1|A2` will yield a shiny alpha Gengar, and then continuing the path with `G1|G1|CR|A4` will yield a second shiny alpha Gengar.
+- `Chain result!` indicates a path that will yield multiple results if traversed. In this case, the `A1|A1|S2|B2|G1|G1|G1|CR` will yield a shiny alpha Basculin, and then continuing the path with `A1|A4` will yield a second shiny alpha Basculin.
 - Any path marked as `Spawns multiple results!` will spawn multiple shiny Pokémon in a single batch.
 - `Skittish` refers to a Pokémon that will run away when frightened and cannot be multibattled with other skittish Pokémon.
     - `Skittish: Aggressive!` means that this path has enough aggressive species (e.g. evolved species or alpha species) to allow for multibattling. Any number of aggressive species can be multibattled with one skittish Pokémon by throwing items at the skittish Pokémon, attracting the attention of the aggressive Pokémon, and sending out your own Pokémon.
