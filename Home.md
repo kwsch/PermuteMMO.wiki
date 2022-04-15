@@ -54,8 +54,6 @@ Following the paths requires at least a basic understanding of how MMO permutati
     - You can set a flag marker and fly, walk, or fast travel to a camp at least 120 meters away.
 - `CR` is for "clear remaining". Clear everything remaining in the first wave in any way desired to start the bonus wave.
 - `Bonus Spawn3` means that when the bonus wave spawns the first 4 Pokémon, the 3rd one is expected to be shiny.
-- `α-Basculin-2 (F): 17 *` denotes that this is a shiny alpha Basculin that required 17 shiny rolls and the final Pokémon will be a star shiny in games with star/square differentiation.
-    - LA does not have square/star shinies. This is only for potential future games in case they have star/square shinies.
 
 ### Further Notes  
 - `Chain result!` indicates a path that will yield multiple results if traversed. In this case, the `A1|A1|S2|B2|G1|G1|G1|CR` will yield a shiny alpha Basculin, and then continuing the path with `A1|A4` will yield a second shiny alpha Basculin.
@@ -66,3 +64,5 @@ Following the paths requires at least a basic understanding of how MMO permutati
     - `Skittish: Multi scaring!` means that this path can be traversed by scaring off a certain number of skittish Pokémon.
     - `Skittish: Multi scaring with aggressive!` means that this path is predominantly skittish and can be traversed with a combination of scaring and multi-battling with aggressive Pokémon.
 - `Single advances!` by itself means this is a path that can be traversed by catching all the Pokémon one by one.
+- `α-Basculin-2 (F): 17 *` denotes that this is a shiny alpha Basculin that required 17 shiny rolls and the final Pokémon will be a star shiny in games with star/square differentiation.
+    - LA does not have square/star shinies. This is only for potential future games in case they have star/square shinies.
