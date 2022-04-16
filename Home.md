@@ -1,5 +1,5 @@
 # Before Starting  
-Yes, CFW is needed to export data from RAM or savedata.
+Yes, CFW is needed to export data from RAM or savedata. If you can obtain the seed through non-CFW methods such as [EtumrepMMO](https://github.com/kwsch/EtumrepMMO), you can use it to create a `spawner.json` to run this program.
 
 # Inputs  
 - Your `main` savedata can be exported using any save manager. This is used to obtain accurate shiny rolls from Pokédex completion and Shiny Charm. Update this save file if you complete more Pokédex entries.
