@@ -47,7 +47,7 @@ Following the paths requires at least a basic understanding of how MMO permutati
     - Conditionally-aggressive Pokémon such as Rotom can be multi-battled if stunned with items prior to sending out your Pokémon.
 - `B` is for beta advances. `B1` means to clear 1 skittish Pokémon. `B3` means to clear 1 skittish and 2 aggressive Pokémon at once in a multibattle.
     - Skittish Pokémon cannot battle with each other, but can battle with multiple aggressive Pokémon.
-- `O` is for oblivious advances. Currently, only Mr. Mime is considered oblivious, as it cannot be multibattled with itself or scared. `O3` means to clear one Mr. Mime and 2 aggressive Pokémon at once in a multibattle.
+- `O` is for oblivious advances. This includes Mr. Mime, Magikarp, and Lickitung line. Oblivious Pokémon cannot be multibattled with itself or scared. `O3` means to clear one oblivious Pokémon and 2 aggressive Pokémon at once in a multibattle.
 - `S` is for scaring advances. This is an advanced strategy for despawning multiple skittish Pokémon.
     - When a skittish Pokémon is scared, a red "!" will appear above its head and then it will run away. You will need to fast travel right to a distant location as they are running away. Here are [two examples](https://imgur.com/a/Pthp6mD).
 - `G` is for ghost spawns. `G2` in this case means to remove 2 spawns in any way (when the first wave is down to the last 4 spawns, multi-battling no longer matters), leave, and return.
